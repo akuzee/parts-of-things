@@ -1,11 +1,11 @@
-# Name That Part
+# Parts of things
 
 Seterra for objects: 3D quiz games that teach you what every part of a thing is
 called. Load a 3D model whose subcomponents are named, and the harness turns it
 into a click-the-part quiz — with see-through, explode, cut-away and layer-peel
 controls so you can reach parts buried inside.
 
-**▶ Play in your browser: https://akuzee.github.io/name-that-part/** — nothing
+**▶ Play in your browser: https://akuzee.github.io/parts-of-things/** — nothing
 to install, download, or unzip.
 
 ## Run it locally
@@ -13,8 +13,8 @@ to install, download, or unzip.
 No build step, no bundler, no unzipping — the repo is the app.
 
 ```sh
-git clone https://github.com/akuzee/name-that-part
-cd name-that-part
+git clone https://github.com/akuzee/parts-of-things
+cd parts-of-things
 node tools/serve.mjs        # → http://localhost:8023
 ```
 

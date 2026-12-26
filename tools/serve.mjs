@@ -24,4 +24,4 @@ http.createServer((req, res) => {
     res.writeHead(200, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream' });
     res.end(data);
   });
-}).listen(port, () => console.log('Part Games → http://localhost:' + port));
+}).listen(port, () => console.log('Parts of things → http://localhost:' + port));
